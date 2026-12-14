@@ -1,0 +1,238 @@
+number,title,repo,url,issue_type,priority,category
+70811,ENH: Add regex=False to Series.str.get_dummies while preserving existing behavior by default,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70811,feature,medium,ui
+70770,"BUG: str.replace/contains/match/count with \w, \d, \s, \b only match ASCII for default str dtype",pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70770,bug,medium,api
+70685,BUG: DataFrame.all/any(skipna=False) raises TypeError for bool[pyarrow] column with NA,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70685,bug,medium,ui
+70487,BUG: Series.mode(dropna=False) raises TypeError for nullable boolean dtype,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70487,bug,medium,ui
+70457,DOC: Fix docs signature for various offset constructors,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70457,documentation,medium,ui
+70256,BUG: setitem with a 0-d ndarray key raises in iloc/loc,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70256,bug,medium,build
+70151,"DOC: clarify and document ODS support in read_excel(), write_excel() and user guide",pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70151,documentation,medium,ui
+70086,DOC: Broken links in documentation,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70086,documentation,medium,ui
+70082,BUG: website builder deletes source files when --target-path equals source_path,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/70082,bug,medium,build
+69959,BUG: iloc assignment raises `ValueError: The truth value of a Series is ambiguous` with duplicated MultiIndex columns,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69959,bug,medium,build
+69923,BUG: groupby cumsum/cummin/cummax/rank give wrong results for datetime/timedelta columns when a group key is NaN,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69923,bug,medium,build
+69919,DOC: document unit-preserving behaviour in timedelta/datetime arithmetic,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69919,documentation,medium,api
+69749,BUG: Series.str.pad/center/ljust/rjust with a negative width raises ArrowInvalid on PyArrow-backed strings,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69749,bug,medium,ui
+69486,"BUG: `Series.str.zfill` with a negative width raises ""Negative buffer resize"" on pyarrow-backed strings (regression on main from #66339)",pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69486,bug,high,performance
+69448,BUG/DEPR: avoid Series.values usage in pd.to_numeric,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69448,bug,medium,api
+69444,ENH: Add optional checkpointing and recovery for long-running apply operations,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69444,feature,medium,performance
+69443,BUG: loc assignment of a length-1 NumPy array into a PyArrow column raises TypeError,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69443,bug,medium,ui
+69436,BUG: Series arithmetic ops with PyArrow dtypes and scalars can upcast,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69436,bug,medium,build
+69432,ENH: ArrowExtensionArray should be supported by HDFStore,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69432,feature,medium,build
+69412,BUG: DataFrame.select with duplicate columns,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69412,bug,medium,build
+69255,DOC: Incorrect read_hdf example,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69255,documentation,medium,api
+69037,BUG: rolling().skew()/.kurt() return NaN once an earlier window's nobs hits 0,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69037,bug,high,performance
+69014,BUG: test assert methods failing on object dtype column with lists of different nesting,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69014,bug,medium,other
+69011,BUG: Value-dependent formatting when casting from datetime to string,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69011,bug,medium,build
+69006,DOC: Incorrect missing-value representation in Python StringDtype documentation,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/69006,documentation,medium,ui
+68962,"ENH: Total (that is: sum or ""margins"") for value_counts()",pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68962,feature,medium,other
+68935,"DOC: Broken links in stable ""Debugging C extensions"" documentation",pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68935,documentation,medium,ui
+68597,Regression: pandas 3.1.0 in cygwin throws error in subprocess,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68597,bug,medium,build
+68505,BUG: parallel read_csv with sqlite converters,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68505,bug,medium,ui
+68437,DOC/RLS: improve the 3.1.0 whatsnew notes,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68437,documentation,high,ui
+68433,ENH: move the postgresql extra from psycopg2 to psycopg 3,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68433,feature,medium,ui
+68372,BUG: mixed int64/float64 Index operations falsely match distinct labels above 2**53,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68372,bug,medium,ui
+68354,BUG: SparseArray-backed Series.any reverses skipna handling for float64 NaN data,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68354,bug,medium,ui
+68310,BUG: .to_latex() throws an exception in some cases,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68310,bug,medium,ui
+68264,BUG: `RangeIndex.symmetric_difference` skips required sort when one side is empty,pandas-dev/pandas,https://github.com/pandas-dev/pandas/issues/68264,bug,medium,ui
+35104,BUG `GridSearchCV(n_jobs=8)` is 10x to 50x slower than in 1.8 on many small tasks: every task pickles the whole callback context tree,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35104,bug,medium,performance
+35096,Allow infinite values in X for IsotonicRegression,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35096,feature,medium,ui
+35089,BUG: thread-based `Parallel` can corrupt the process-wide warning filters,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35089,bug,medium,ui
+35088,`move_to` not working with array_api_strict CPU device and DPNP arrays,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35088,bug,medium,ui
+35070,BUG: StandardScaler.partial_fit replaces an existing variance with NaN when a new dense batch has an all-NaN feature,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35070,bug,medium,ui
+35060,"ENH Ridge: support `solver=""cholesky""` for array API inputs",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35060,feature,medium,build
+35052,"FeatureAgglomeration.inverse_transform fails on list/DataFrame input, including its own set_output result",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35052,bug,medium,ui
+35049,ARDRegression.scores_ combines updated precisions with the previous posterior,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35049,bug,medium,ui
+35048,"BUG: trees `fit(..., check_input=False)` silently ignores missing values",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35048,bug,medium,build
+35047,BUG: `BaggingClassifier` with feature sub-sampling fails when routing `X_val` to `HistGradientBoosting*`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35047,bug,medium,ui
+35038,`from sklearn.model_selection import *` raises ImportError since 1.8.0,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35038,bug,medium,build
+35033,DOC: RFECV per-split ranking and support shapes omit the feature axis,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35033,documentation,medium,ui
+35032,BUG: Explicit validation data does not enable HistGradientBoosting automatic early stopping,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35032,bug,medium,ui
+35031,BUG: Pipeline.fit_predict skips transform_input for final-step metadata,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35031,bug,medium,ui
+35029,BUG: LogisticRegression (and other GLMs) can silently return badly wrong coefficients on off-centered data,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35029,bug,medium,ui
+35027,permutation_importance computes non-zero importance for features the model never uses when max_samples < 1,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35027,bug,medium,ui
+35018,DOC/ENH: StandardScaler silently sets scale to 1.0 for zero-variance features with no warning,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35018,documentation,medium,ui
+35016,Ridge solver is set to Cholesky even if SVD is used,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35016,bug,medium,build
+35014,Sharing links from scikit-learn.org gives the wrong link,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35014,bug,medium,build
+35001,Another UnicodeDecodeError on Windows with GBK,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/35001,bug,medium,ui
+34992,Incorrect random_state description in RANSACRegressor documentation,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34992,documentation,medium,ui
+34989,Clarify parameter/hyperparameter terminology in the cross-validation workflow diagram,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34989,documentation,medium,ui
+34987,"BUG fetch_file(url, folder=...) crashes with confusing FileNotFoundError instead of creating the directory",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34987,bug,medium,ui
+34979,Clarify the random_state description in train_test_split documentation,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34979,documentation,medium,build
+34956,Support infinite values in DecisionTree/RandomForest/ExtraTrees (now that NaN is supported),scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34956,feature,medium,ui
+34946,Add support for NumPy `StringDType`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34946,feature,medium,ui
+34945,Add Population Stability Index (PSI) as a model/data drift metric,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34945,feature,medium,ui
+34943,Add Information Value (IV) / Weight-of-Evidence binning as metric and feature-selection,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34943,feature,medium,ui
+34942,"[BUG] RidgeClassifierCV(scoring=""accuracy"", cv=None) returns incorrect best_score_ for binary classification",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34942,bug,medium,performance
+34900,Documentation: Incorrect description of statistic computed by MaxAbsScaler.partial_fit,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34900,documentation,medium,ui
+34889,balanced_accuracy_score(adjusted=True) returns -inf when a single class survives the NaN filter,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34889,bug,medium,ui
+34883,"[BUG] `compute_class_weight` coerces class labels to int in 1.9, breaking dict lookup for string labels",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34883,bug,medium,ui
+34880,"SelectFromModel's `prefit` fails unless fit is called when set_output(transform=""pandas"")",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34880,documentation,medium,build
+34865,Investigation: Meson silently downgrades -O3 to -O2 under conda-forge CFLAGS,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34865,bug,medium,ui
+34863,missing import of `numpy`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34863,documentation,medium,ui
+34857,BUG: `QuantileTransformer()` sub-sampling impact is too high for sparse matrices,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34857,bug,medium,ui
+34845,BIC-based model selection in plot_gmm_selection.py silently picks the wrong model under anisotropy severe enough to break its own initialization,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34845,documentation,medium,build
+34842,GaussianMixture is not a universal fix for anisotropy — plot_kmeans_assumptions.py doesn't show the case where whitening is needed too,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34842,documentation,medium,ui
+34828,StratifiedGroupKFold returns an empty fold when n_groups == n_splits: least-populated-fold tiebreak is defeated by 1-ULP noise,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34828,bug,medium,build
+34825,Usage of sample weights in `min_impurity_decrease` in RandomForest*,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34825,documentation,medium,ui
+34822,OneHotEncoder unknown-category warning is incorrect for columns without an infrequent category,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34822,bug,medium,build
+34820,Methodology details for KMeans not described and no reference given,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34820,documentation,medium,build
+34816,`ScoringMonitor` is mutated by its listener thread while joblib pickles the estimator,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34816,bug,medium,build
+34807,Dual problem formulation approach is not mentioned in Ridge solvers,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34807,documentation,medium,ui
+34792,Race when pickling RecordingCallback during process-based parallelism on Python 3.14,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34792,bug,medium,ui
+34781,Adding Intel as Financial partner,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34781,feature,medium,build
+34768,"DictionaryLearning with split_sign=True breaks Pipeline.predict, get_feature_names_out and float32 dtype preservation",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34768,bug,medium,ui
+34745,BUG sample-weight ignored by `min_sample_leaf` in HGBDT,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34745,bug,medium,ui
+34744,BUG: Two ProgressBar on the same estimator raises a KeyErr,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34744,bug,medium,build
+34738,PytestRemovedIn10Warning (pytest version 9.1.1.) with sklearn parametrize_with_checks,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34738,bug,medium,ui
+34734,BUG: Callback's _worker_connections cache grows too big,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34734,bug,medium,performance
+34732,"⚠️ CI failed on Unit tests Linux pymin_conda_forge_arm (last failure: Aug 12, 2026) ⚠️",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34732,bug,medium,ui
+34675,Can't `transform_input` for `fit_params` in `fit`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34675,bug,medium,ui
+34674,Can't `transform_input` for `fit_params`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34674,bug,medium,ui
+34673,Zero `sample_weight` raises ValueError in IsolationForest and Bagging estimators when bootstrap=False,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34673,bug,high,ui
+34672,PCA does not discard singular values equal to zero,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34672,feature,medium,build
+34669,Document tie-breaking behavior for max_categories in OneHotEncoder/OrdinalEncoder infrequent category grouping,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34669,documentation,medium,ui
+34661,dump_svmlight_file segfaults with multilabel=True and a 1D target array,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34661,bug,medium,ui
+34660,adding weights to the calculation for Ledoit Wolf,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34660,feature,medium,build
+34651,"⚠️ CI failed on Unit tests Linux x86-64 pylatest_free_threaded (last failure: Oct 07, 2026) ⚠️",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34651,bug,medium,ui
+34649,Add option to drop infrequent categories in OneHotEncoder,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34649,feature,medium,ui
+34648,DOC: Array API - mention torch XPU is a bit unstable,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34648,documentation,medium,api
+34647,OPTICS always triggers and EfficiencyWarning,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34647,bug,medium,ui
+34641,DOC: Add table to Recommendation Summary section in Common Pitfalls,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34641,documentation,medium,build
+34628,Support custom per-class decision thresholds and a rejection option in `sklearn.metrics.confusion_matrix` and `sklearn.metrics.ConfusionMatrixDisplay`.,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34628,feature,medium,build
+34626,`UnionFind.fast_find`'s path compression never touches the queried node — quadratic linkage labelling,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34626,bug,medium,ui
+34622,explained_variance_score returns a perfect 1.0 for a single sample (silently breaks LeaveOneOut CV),scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34622,bug,medium,performance
+34618,"Perf: `PCA(n_components=""mle"")` uses O(d^3) version of Minka's algorithm when O(d^2) exists",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34618,feature,medium,ui
+34615,DOC: Proposal for FinTech payment fraud example evaluating imbalanced PR curves,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34615,documentation,medium,ui
+34596,Explicit documentation / contract for free-threading,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34596,documentation,medium,ui
+34595,Allow TunedThresholdClassifierCV to assess threshold variability and examine all possible thresholds,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34595,feature,medium,ui
+34571,Optional return of reduced distances in neighbors.Tree.query,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34571,feature,medium,ui
+34563,asv benchmarks are broken with latest asv_runner,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34563,bug,medium,build
+34538,PowerTransformer raises raw TypeError on Pandas nullable integer (Int64) and float (Float64) dtypes containing pd.NA,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34538,bug,medium,build
+34532,"Add collapse option for right-hand ""On this page"" sidebar",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34532,feature,medium,ui
+34531,LogisticRegressionCV raises TypeError: make_scorer() got multiple values for keyword argument 'pos_label' with string scoring on binary classification (v1.9 regression),scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34531,bug,medium,ui
+34529,"Failing wheel builds removed sklearn from anaconda nightly wheels, causing downstream CI failure",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34529,bug,medium,ui
+34521,Doc CI failure due to seaborn bug,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34521,documentation,medium,ui
+34497,GradientBoostingClassifier/Regressor._resize_state raises TypeError instead of ValueError on smaller n_estimators,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34497,bug,medium,ui
+34477,Infinite Recursion when using a mock as param for a Mock Classifier,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34477,bug,medium,performance
+34472,AdaBoostClassifier/Regressor.feature_importances_ has dead error-handling code,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34472,bug,medium,ui
+34459,DOC: clarify n_iter_ can be 0 when warm_start=True in LogisticRegression,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34459,documentation,medium,ui
+34454,[DOC] Improve docstring for `orthogonal_mp`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34454,documentation,medium,ui
+34437,The PyPI wheel doesn't bundle the right `libgomp` on Linux,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34437,bug,medium,ui
+34436,Birch: subcluster radius is numerically unstable far from the origin — clustering is not translation-invariant,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34436,bug,medium,ui
+34431,Separate control over response surfaces and class boundaries in `DecisionBoundaryDisplay`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34431,feature,medium,ui
+34401,DOC: fix typo and inconsistencies in RidgeClassifier docstrings,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34401,documentation,medium,ui
+34396,DOC: n_jobs parameter in LogisticRegression missing inline deprecation notice,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34396,documentation,medium,ui
+34366,Accessibility issues in documentation website,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34366,documentation,medium,ui
+34354,DOC: fix grammatical errors in AdaBoostClassifier and AdaBoostRegressor docstrings,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34354,documentation,medium,build
+34351,Reconsider zero-affinity row fallback in LabelPropagation/LabelSpreading (fit + predict_proba) to mathematically valid probability distributions,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34351,bug,medium,ui
+34344,"⚠️ CI failed on Unit tests Linux x86-64 pylatest_pip_scipy_dev (last failure: Jul 20, 2026) ⚠️",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34344,bug,medium,ui
+34338,radius_neighbors with array radius works with n_jobs=1 but raises ValueError for n_jobs>1,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34338,bug,medium,performance
+34327,Creating pipelines with default arguments for methods in steps,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34327,feature,medium,build
+34319,DOC Sphinx `linkcheck` may not work as expected as there are broken links on scikit-learn ,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34319,documentation,medium,build
+34315,Off-by-one indexing error in paired_manhattan_distances docstring,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34315,documentation,medium,ui
+34312,"`CalibratedClassifierCV(method=""sigmoid"")` should always take the raw logits as inputs instead of the predicted probabilities",scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34312,bug,medium,build
+34310,det_curve thresholds docstring claims a decreasing array but returns increasing,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34310,documentation,medium,ui
+34307,Using `move_to` on a numpy array with negative stride crashes the Python process,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34307,bug,medium,api
+34304,Speed up histogram bin creation in `sklearn.ensemble._hist_gradient_boosting.binning`,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34304,feature,medium,build
+34299,Possible indexing inconsistency in K-Means inertia summation formula,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34299,documentation,medium,ui
+34298,BUG: `QuantileTransformer()` may materialize sparse matrices,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn/issues/34298,bug,medium,ui
+37790,[Compiler Bug]: React Compiler breaks useFrameCallback memoization,facebook/react,https://github.com/react/react/issues/37790,bug,medium,ui
+37787,"[DevTools Bug] Cannot add child ""20185"" to parent ""19588"" because parent node was not found in the Store.",facebook/react,https://github.com/react/react/issues/37787,bug,medium,ui
+37733,[DevTools Bug]: Profiler crashes for a controlled `memo(forwardRef(...))` component when recording render reasons,facebook/react,https://github.com/react/react/issues/37733,bug,medium,ui
+37727,[Compiler Bug]: babel seems to not apply `babel-plugin-react-compiler`,facebook/react,https://github.com/react/react/issues/37727,bug,medium,ui
+37706,"[DevTools Bug] Cannot remove node ""7321"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37706,bug,medium,ui
+37704,"[DevTools Bug] Cannot add child ""424"" to parent ""423"" because parent node was not found in the Store.",facebook/react,https://github.com/react/react/issues/37704,bug,medium,ui
+37681,[DevTools Bug]: Extension reloads on client-side navigation,facebook/react,https://github.com/react/react/issues/37681,bug,medium,ui
+37649,[DevTools Bug]: DevTools v8.0.0 freezes when it can't find sourcemap script resources,facebook/react,https://github.com/react/react/issues/37649,bug,medium,ui
+37639,[DevTools Bug]: standalone bundle should be rebuilt with a patched ws 7.x release,facebook/react,https://github.com/react/react/issues/37639,bug,medium,ui
+37624,[DevTools Bug]: standalone startServer ignores the host argument and listens beyond loopback,facebook/react,https://github.com/react/react/issues/37624,bug,medium,ui
+37585,[Compiler Bug]: Moving an unreachable early return changes child rendering,facebook/react,https://github.com/react/react/issues/37585,bug,medium,ui
+37534,[DevTools Bug]: Inspect button does not work with top-layer elements like <dialog>,facebook/react,https://github.com/react/react/issues/37534,bug,medium,ui
+37508,"[DevTools Bug] Cannot remove node ""1708"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37508,bug,medium,ui
+37394,[Compiler Bug]: parameters or variables in nested functions can cause those functions to be misidentified as uninitialized,facebook/react,https://github.com/react/react/issues/37394,bug,medium,ui
+37377,"[DevTools Bug] Cannot remove node ""2450"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37377,bug,medium,ui
+37320,"[DevTools Bug] Cannot add child ""271"" to parent ""259"" because parent node was not found in the Store.",facebook/react,https://github.com/react/react/issues/37320,bug,medium,ui
+37319,"[DevTools Bug] Cannot reorder children for node ""2994"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37319,bug,medium,ui
+37311,Bin[DevTools Bug]:,facebook/react,https://github.com/react/react/issues/37311,bug,medium,api
+37310,[Compiler Bug]:,facebook/react,https://github.com/react/react/issues/37310,bug,medium,ui
+37270,[Compiler Bug]: recursive function call in useMemo() is misidentified as a dependency,facebook/react,https://github.com/react/react/issues/37270,bug,medium,ui
+37265,[Compiler Bug]: React Compiler - Runtime gating drops named exports for hoisted components and overloaded hooks,facebook/react,https://github.com/react/react/issues/37265,bug,medium,ui
+37264,"[DevTools Bug] Cannot remove node ""3469"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37264,bug,medium,ui
+37243,"[DevTools Bug] Cannot remove node ""5060"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37243,bug,medium,ui
+37231,[Compiler Bug]: React Compiler changes quoted computed property access to dot notation,facebook/react,https://github.com/react/react/issues/37231,bug,medium,ui
+37228,[Compiler Bug]: crashes with “Expected a node for all scopes”,facebook/react,https://github.com/react/react/issues/37228,bug,medium,ui
+37224,[Compiler Bug]: Variable reassigned across two reactive scopes is clobbered by the later scope's cache restore,facebook/react,https://github.com/react/react/issues/37224,bug,medium,ui
+37209,[Compiler Bug]: stale computed value,facebook/react,https://github.com/react/react/issues/37209,bug,medium,ui
+37205,"[DevTools Bug] Cannot add child ""10146"" to parent ""5056"" because parent node was not found in the Store.",facebook/react,https://github.com/react/react/issues/37205,bug,medium,ui
+37194,[Compiler Bug]: Compiler-generated _c reference breaks inline JSX components in jest.mock() factories,facebook/react,https://github.com/react/react/issues/37194,bug,medium,ui
+37150,"[DevTools Bug] Cannot add child ""40011"" to parent ""39083"" because parent node was not found in the Store.",facebook/react,https://github.com/react/react/issues/37150,bug,medium,ui
+37149,[Compiler Bug]: (infer/all) prevents react-hook-form reset() from updating uncontrolled inputs,facebook/react,https://github.com/react/react/issues/37149,bug,medium,ui
+37136,[DevTools Bug]: React DevTools crash Chrome DevTools,facebook/react,https://github.com/react/react/issues/37136,bug,medium,performance
+37074,[DevTools Bug]: Profiler tab position not remembered,facebook/react,https://github.com/react/react/issues/37074,bug,medium,build
+37058,[Compiler Bug]: `Invariant: [InferMutationAliasingEffects] Expected value kind to be initialized` on passing reference to current function to other function,facebook/react,https://github.com/react/react/issues/37058,bug,medium,ui
+37034,[Compiler Bug]: Dependency precision changes after unrelated optional-chain property read,facebook/react,https://github.com/react/react/issues/37034,bug,medium,ui
+37007,"[DevTools Bug] Cannot reorder children for node ""2547"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/37007,bug,medium,ui
+37003,[DevTools Bug]: confused on prerender pages and resulting in high-cpu usage loop,facebook/react,https://github.com/react/react/issues/37003,bug,medium,ui
+37001,"[Compiler Bug]: React Compiler keeps ""new Date().getTime()"" constant across component re-renders",facebook/react,https://github.com/react/react/issues/37001,bug,medium,ui
+37000,[Compiler Bug]: MobX observer component is compiled without an incompatible-library diagnostic and loses reactivity,facebook/react,https://github.com/react/react/issues/37000,bug,medium,ui
+36989,"[DevTools Bug] Cannot remove node ""243"" because no matching node was found in the Store.",facebook/react,https://github.com/react/react/issues/36989,bug,medium,ui
+340512,[Error] unhandlederror-Invalid arguments: Vertically offset by 19,microsoft/vscode,https://github.com/microsoft/vscode/issues/340512,bug,high,build
+340511,[Error] unhandlederror-Invalid debug adapter,microsoft/vscode,https://github.com/microsoft/vscode/issues/340511,bug,high,api
+340508,Agent Host: open canvases close when a send triggers a session configuration refresh,microsoft/vscode,https://github.com/microsoft/vscode/issues/340508,bug,medium,build
+340503,Chat sticky scroll clips messages starting with bullet points,microsoft/vscode,https://github.com/microsoft/vscode/issues/340503,bug,medium,ui
+340498,Checkboxes when reviewing commit by commit don't work,microsoft/vscode,https://github.com/microsoft/vscode/issues/340498,bug,medium,api
+340431,"Agent host (Copilot): workspaceless chats drop the workspaceless instructions on resume, breaking the prompt cache between turns",microsoft/vscode,https://github.com/microsoft/vscode/issues/340431,bug,medium,ui
+340348,Support Env Var expansion in VS Code mcp.json,microsoft/vscode,https://github.com/microsoft/vscode/issues/340348,bug,medium,api
+340336,"Sessions: orphaned ""Session"" entries load, then disappear when opened",microsoft/vscode,https://github.com/microsoft/vscode/issues/340336,bug,medium,ui
+340324,Completed Agent Host session remains Working in title bar,microsoft/vscode,https://github.com/microsoft/vscode/issues/340324,bug,medium,ui
+340308,[Error] unhandlederror-Git error,microsoft/vscode,https://github.com/microsoft/vscode/issues/340308,bug,high,ui
+340307,[Error] unhandlederror-Timeout waiting for server to close,microsoft/vscode,https://github.com/microsoft/vscode/issues/340307,bug,high,ui
+340304,[Error] [GitHub.copilot-chat] unhandlederror-Cannot read properties of undefined (reading 'length')  TypeError: Cannot read proper...,microsoft/vscode,https://github.com/microsoft/vscode/issues/340304,bug,high,build
+340303,[Error] [GitHub.copilot-chat] unhandlederror-StringDecoder is not a constructor,microsoft/vscode,https://github.com/microsoft/vscode/issues/340303,bug,high,ui
+340300,Agents window: setting to choose the default model for new sessions,microsoft/vscode,https://github.com/microsoft/vscode/issues/340300,feature,medium,api
+340286,Support workspace-scoped keyboard shortcuts,microsoft/vscode,https://github.com/microsoft/vscode/issues/340286,feature,medium,api
+340236,[chat-perf] layoutDurationMs regressed 20–39% in 8 chat scenarios,microsoft/vscode,https://github.com/microsoft/vscode/issues/340236,bug,high,performance
+340226,Inline chat terminal stops updating for long-running background shells,microsoft/vscode,https://github.com/microsoft/vscode/issues/340226,bug,medium,build
+340225,Background Shells preview truncates long-running shell output,microsoft/vscode,https://github.com/microsoft/vscode/issues/340225,bug,medium,build
+340173,Automations: choosing a folder in the automation dialog's workspace picker doesn't add it to history,microsoft/vscode,https://github.com/microsoft/vscode/issues/340173,bug,medium,other
+340165,MCP Apps: Agent Host drops structuredContent from tool-result notifications,microsoft/vscode,https://github.com/microsoft/vscode/issues/340165,bug,medium,build
+340157,Agent Host: first-turn materialization waits ~8.5s after SDK initialization,microsoft/vscode,https://github.com/microsoft/vscode/issues/340157,bug,medium,ui
+340138,Agent Host BYOK bridge drops provider configurationSchema and statusIcon from the model picker,microsoft/vscode,https://github.com/microsoft/vscode/issues/340138,bug,medium,ui
+340073,"[Error] [GitHub.copilot-chat] unhandlederror-An unexpected error occurred: {""type"":""failed"",""reason"":""Error on conversation reques...",microsoft/vscode,https://github.com/microsoft/vscode/issues/340073,bug,high,performance
+340071,[Error] unhandlederror-PerfSampleError: by <<renderer>> in Kbt#workbench.desktop.main.js:764:4996,microsoft/vscode,https://github.com/microsoft/vscode/issues/340071,bug,high,ui
+340061,[Error] [GitHub.copilot-chat] unhandlederror-Task API request failed: 500 ,microsoft/vscode,https://github.com/microsoft/vscode/issues/340061,bug,high,ui
+340060,[Error] [GitHub.copilot-chat] unhandlederror-Cannot read properties of null (reading 'allowRepositoryUrl'),microsoft/vscode,https://github.com/microsoft/vscode/issues/340060,bug,high,ui
+340059,[Error] unhandlederror-The chat could not be found.,microsoft/vscode,https://github.com/microsoft/vscode/issues/340059,bug,high,ui
+340058,[Error] unhandlederror-Timed out waiting for URI handler,microsoft/vscode,https://github.com/microsoft/vscode/issues/340058,bug,high,ui
+340057,[Error] unhandlederror-<syntax> TypeScript Server Error (6.0.3) Cannot read properties of undefined (reading...,microsoft/vscode,https://github.com/microsoft/vscode/issues/340057,bug,high,ui
+340044,memory fills up whenever open chat window,microsoft/vscode,https://github.com/microsoft/vscode/issues/340044,bug,high,performance
+340039,Copilot LM API: large gpt-4o-mini request bursts produce thousands of HTTP 429 failures,microsoft/vscode,https://github.com/microsoft/vscode/issues/340039,bug,medium,ui
+340027,Copilot chat feedback,microsoft/vscode,https://github.com/microsoft/vscode/issues/340027,bug,medium,ui
+340019,Agents Window: Cmd+Escape does not stop the first request,microsoft/vscode,https://github.com/microsoft/vscode/issues/340019,bug,medium,build
+340001,Remove the AI Usage Statistics widget,microsoft/vscode,https://github.com/microsoft/vscode/issues/340001,feature,medium,api
+339997,Remote agent host: large chat history exceeds tunnel gateway frame limit and causes terminal timeout,microsoft/vscode,https://github.com/microsoft/vscode/issues/339997,bug,medium,ui
+339996,[chat-perf] layoutDurationMs regressed 23–46% in 7 chat scenarios (first run),microsoft/vscode,https://github.com/microsoft/vscode/issues/339996,bug,high,performance
+339974,HydraFusion telemetry cleanup,microsoft/vscode,https://github.com/microsoft/vscode/issues/339974,bug,medium,ui
+339963,Connected tabs: customized active background exposes shoulder join artifacts,microsoft/vscode,https://github.com/microsoft/vscode/issues/339963,bug,medium,ui
+339956,"Same-named MCP servers in different workspace roots overwrite each other, so their enablement is shared",microsoft/vscode,https://github.com/microsoft/vscode/issues/339956,bug,medium,build
+339955,"MCP migration writes `type: ""local""` to workspace .mcp.json, which VS Code can't read, so the servers disappear",microsoft/vscode,https://github.com/microsoft/vscode/issues/339955,bug,medium,build
+339946,"VoiceOver reads a ""?"" gremlin character before items in the Agents window branch picker",microsoft/vscode,https://github.com/microsoft/vscode/issues/339946,bug,medium,ui
+339943,"Agents window Settings editor says ""Modified in Workspace"" though the tab is named ""Agents Window""",microsoft/vscode,https://github.com/microsoft/vscode/issues/339943,bug,medium,ui
+339938,Sandboxed Copilot sessions hang during MCP startup when using a localhost proxy,microsoft/vscode,https://github.com/microsoft/vscode/issues/339938,bug,medium,ui
+339932,HydraFusion: hydrafusion_turn total_nano_aiu misses background subagent spend after a phase ends,microsoft/vscode,https://github.com/microsoft/vscode/issues/339932,bug,medium,build
+339874,Managed settings do not disable the Codex harness,microsoft/vscode,https://github.com/microsoft/vscode/issues/339874,bug,medium,build
+339865,Moving chat in the grid behavior is inconsistent,microsoft/vscode,https://github.com/microsoft/vscode/issues/339865,bug,medium,build
+339863,Resizing the window with grid items is slow,microsoft/vscode,https://github.com/microsoft/vscode/issues/339863,bug,medium,ui
+339861,Auto resizing behavior in the grid is confusing,microsoft/vscode,https://github.com/microsoft/vscode/issues/339861,bug,medium,api
+339860,Send button gets cut off in the grid,microsoft/vscode,https://github.com/microsoft/vscode/issues/339860,bug,medium,api
+339850,Double scrollbar shows up when using session grids on small window sizes,microsoft/vscode,https://github.com/microsoft/vscode/issues/339850,bug,medium,api
+339844,automations: disabled automations should go into a collapsible menu,microsoft/vscode,https://github.com/microsoft/vscode/issues/339844,feature,medium,ui
+339842,automations: sandboxing for terminal value is not respected,microsoft/vscode,https://github.com/microsoft/vscode/issues/339842,bug,medium,build
+339837,Browser: blank child page shouldn't auto-select the URL bar,microsoft/vscode,https://github.com/microsoft/vscode/issues/339837,bug,medium,build
+339819,[Error] unhandlederror-start must be before end,microsoft/vscode,https://github.com/microsoft/vscode/issues/339819,bug,high,ui
+339818,[Error] unhandlederror-Illegal value for lineNumber,microsoft/vscode,https://github.com/microsoft/vscode/issues/339818,bug,high,api
+339804,[Error] unhandlederror-command 'workbench.extensions.installExtension' not found,microsoft/vscode,https://github.com/microsoft/vscode/issues/339804,bug,high,ui
+339803,[Error] unhandlederror-chatParticipant must be declared in package.json: copilot-cloud-agent,microsoft/vscode,https://github.com/microsoft/vscode/issues/339803,bug,high,ui
+339802,"[Error] unhandlederror-[UriError]: If a URI contains an authority component, then the path component must begin with a slash — a",microsoft/vscode,https://github.com/microsoft/vscode/issues/339802,bug,high,api
+339799,Does Docker need to be running to mark session as done?,microsoft/vscode,https://github.com/microsoft/vscode/issues/339799,bug,medium,build
+339776,Full output doesn't show for Copilot harness after restart,microsoft/vscode,https://github.com/microsoft/vscode/issues/339776,bug,medium,build

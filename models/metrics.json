@@ -1,0 +1,177 @@
+{
+  "prefix_leakage_comparison": {
+    "stripped_default": {
+      "issue_type": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.908
+      },
+      "priority": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.7767
+      },
+      "category": {
+        "accuracy": 0.5417,
+        "macro_f1": 0.311
+      }
+    },
+    "raw_unstripped": {
+      "issue_type": {
+        "accuracy": 0.9583,
+        "macro_f1": 0.938
+      },
+      "priority": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.7767
+      },
+      "category": {
+        "accuracy": 0.5417,
+        "macro_f1": 0.311
+      }
+    }
+  },
+  "majority_baselines": {
+    "issue_type": {
+      "majority_class": "bug",
+      "baseline_accuracy": 0.73
+    },
+    "priority": {
+      "majority_class": "medium",
+      "baseline_accuracy": 0.8945
+    },
+    "category": {
+      "majority_class": "ui",
+      "baseline_accuracy": 0.6371
+    }
+  },
+  "issue_type": {
+    "models": {
+      "LogisticRegression": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.908
+      },
+      "LinearSVC": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.908
+      },
+      "SGDClassifier": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.908
+      }
+    },
+    "best_model": "LogisticRegression",
+    "classes": [
+      "bug",
+      "documentation",
+      "feature"
+    ],
+    "confusion_matrix": [
+      [
+        34,
+        0,
+        1
+      ],
+      [
+        2,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ]
+  },
+  "priority": {
+    "models": {
+      "LogisticRegression": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.7767
+      },
+      "LinearSVC": {
+        "accuracy": 0.9167,
+        "macro_f1": 0.7767
+      },
+      "SGDClassifier": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.846
+      }
+    },
+    "best_model": "SGDClassifier",
+    "classes": [
+      "high",
+      "medium"
+    ],
+    "confusion_matrix": [
+      [
+        4,
+        3
+      ],
+      [
+        0,
+        41
+      ]
+    ]
+  },
+  "category": {
+    "models": {
+      "LogisticRegression": {
+        "accuracy": 0.5417,
+        "macro_f1": 0.311
+      },
+      "LinearSVC": {
+        "accuracy": 0.5,
+        "macro_f1": 0.1581
+      },
+      "SGDClassifier": {
+        "accuracy": 0.5417,
+        "macro_f1": 0.1694
+      }
+    },
+    "best_model": "LogisticRegression",
+    "classes": [
+      "api",
+      "build",
+      "other",
+      "performance",
+      "ui"
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        0,
+        1,
+        22
+      ]
+    ]
+  }
+}

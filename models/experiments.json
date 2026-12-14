@@ -1,0 +1,269 @@
+{
+  "5fold_cv_results": {
+    "issue_type": {
+      "LogisticRegression": {
+        "mean_macro_f1": 0.8632,
+        "std_macro_f1": 0.0812,
+        "folds": [
+          0.9649,
+          0.7568,
+          0.9074,
+          0.7781,
+          0.909
+        ]
+      },
+      "LinearSVC": {
+        "mean_macro_f1": 0.9069,
+        "std_macro_f1": 0.0441,
+        "folds": [
+          0.9649,
+          0.8336,
+          0.9074,
+          0.8936,
+          0.9352
+        ]
+      },
+      "SGDClassifier": {
+        "mean_macro_f1": 0.8993,
+        "std_macro_f1": 0.0575,
+        "folds": [
+          0.9649,
+          0.7952,
+          0.9074,
+          0.8936,
+          0.9352
+        ]
+      }
+    },
+    "priority": {
+      "LogisticRegression": {
+        "mean_macro_f1": 0.9058,
+        "std_macro_f1": 0.0554,
+        "folds": [
+          0.8636,
+          0.9387,
+          0.8634,
+          0.8634,
+          1.0
+        ]
+      },
+      "LinearSVC": {
+        "mean_macro_f1": 0.8869,
+        "std_macro_f1": 0.0781,
+        "folds": [
+          0.7689,
+          0.9387,
+          0.8634,
+          0.8634,
+          1.0
+        ]
+      },
+      "SGDClassifier": {
+        "mean_macro_f1": 0.9359,
+        "std_macro_f1": 0.0433,
+        "folds": [
+          0.9387,
+          0.9387,
+          0.9386,
+          0.8634,
+          1.0
+        ]
+      }
+    },
+    "category": {
+      "LogisticRegression": {
+        "mean_macro_f1": 0.2989,
+        "std_macro_f1": 0.0922,
+        "folds": [
+          0.2558,
+          0.2853,
+          0.3122,
+          0.4609,
+          0.1804
+        ]
+      },
+      "LinearSVC": {
+        "mean_macro_f1": 0.2951,
+        "std_macro_f1": 0.0914,
+        "folds": [
+          0.2941,
+          0.2124,
+          0.2596,
+          0.47,
+          0.2394
+        ]
+      },
+      "SGDClassifier": {
+        "mean_macro_f1": 0.275,
+        "std_macro_f1": 0.0603,
+        "folds": [
+          0.2721,
+          0.2124,
+          0.2644,
+          0.388,
+          0.2381
+        ]
+      }
+    }
+  },
+  "repo_aware_results": {
+    "issue_type": {
+      "microsoft/vscode": 0.4828,
+      "pandas-dev/pandas": 0.5385,
+      "scikit-learn/scikit-learn": 0.3741
+    },
+    "priority": {
+      "microsoft/vscode": 0.3939,
+      "pandas-dev/pandas": 0.4776,
+      "scikit-learn/scikit-learn": 0.4975
+    },
+    "category": {
+      "facebook/react": 0.1782,
+      "microsoft/vscode": 0.1273,
+      "pandas-dev/pandas": 0.1302,
+      "scikit-learn/scikit-learn": 0.2067
+    }
+  },
+  "train_test_scores": {
+    "issue_type": {
+      "train_acc": 1.0,
+      "train_macro_f1": 1.0,
+      "test_acc": 0.9375,
+      "test_macro_f1": 0.908
+    },
+    "priority": {
+      "train_acc": 1.0,
+      "train_macro_f1": 1.0,
+      "test_acc": 0.9167,
+      "test_macro_f1": 0.7767
+    },
+    "category": {
+      "train_acc": 0.9418,
+      "train_macro_f1": 0.9264,
+      "test_acc": 0.5417,
+      "test_macro_f1": 0.311
+    }
+  },
+  "experiments": {
+    "exp1_models": {
+      "issue_type": {
+        "LogisticRegression": {
+          "mean": 0.8632,
+          "std": 0.0812
+        },
+        "LinearSVC": {
+          "mean": 0.9069,
+          "std": 0.0441
+        },
+        "SGDClassifier": {
+          "mean": 0.8993,
+          "std": 0.0575
+        }
+      },
+      "priority": {
+        "LogisticRegression": {
+          "mean": 0.9058,
+          "std": 0.0554
+        },
+        "LinearSVC": {
+          "mean": 0.8869,
+          "std": 0.0781
+        },
+        "SGDClassifier": {
+          "mean": 0.9359,
+          "std": 0.0433
+        }
+      },
+      "category": {
+        "LogisticRegression": {
+          "mean": 0.2989,
+          "std": 0.0922
+        },
+        "LinearSVC": {
+          "mean": 0.2951,
+          "std": 0.0914
+        },
+        "SGDClassifier": {
+          "mean": 0.275,
+          "std": 0.0603
+        }
+      }
+    },
+    "exp2_ngrams": {
+      "issue_type": {
+        "unigram_(1,1)": {
+          "mean": 0.8845,
+          "std": 0.0727
+        },
+        "unigram_bigram_(1,2)": {
+          "mean": 0.8632,
+          "std": 0.0812
+        },
+        "unigram_bigram+stopwords": {
+          "mean": 0.8867,
+          "std": 0.0683
+        }
+      },
+      "priority": {
+        "unigram_(1,1)": {
+          "mean": 0.9209,
+          "std": 0.0519
+        },
+        "unigram_bigram_(1,2)": {
+          "mean": 0.9058,
+          "std": 0.0554
+        },
+        "unigram_bigram+stopwords": {
+          "mean": 0.8869,
+          "std": 0.0781
+        }
+      },
+      "category": {
+        "unigram_(1,1)": {
+          "mean": 0.3195,
+          "std": 0.0939
+        },
+        "unigram_bigram_(1,2)": {
+          "mean": 0.2989,
+          "std": 0.0922
+        },
+        "unigram_bigram+stopwords": {
+          "mean": 0.2958,
+          "std": 0.098
+        }
+      }
+    },
+    "exp3_classweights": {
+      "issue_type": {
+        "class_weight_None": {
+          "mean": 0.5552,
+          "std": 0.1101
+        },
+        "class_weight_balanced": {
+          "mean": 0.8632,
+          "std": 0.0812
+        }
+      },
+      "priority": {
+        "class_weight_None": {
+          "mean": 0.8255,
+          "std": 0.0464
+        },
+        "class_weight_balanced": {
+          "mean": 0.9058,
+          "std": 0.0554
+        }
+      },
+      "category": {
+        "class_weight_None": {
+          "mean": 0.1802,
+          "std": 0.035
+        },
+        "class_weight_balanced": {
+          "mean": 0.2989,
+          "std": 0.0922
+        }
+      }
+    }
+  }
+}
